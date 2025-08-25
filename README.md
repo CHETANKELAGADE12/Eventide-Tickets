@@ -1,5 +1,3 @@
-# Firebase Studio
+# Eventide Tickets
 
-This is a NextJS starter in Firebase Studio.
-
-To get started, take a look at src/app/page.tsx.
+A vibrant and modern online ticket booking system to discover and purchase tickets for various events. This project was generated in Firebase Studio.
