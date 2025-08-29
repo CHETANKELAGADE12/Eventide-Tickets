@@ -26,7 +26,7 @@ export function EventCard({ event, className }: EventCardProps) {
   const eventCategory = isEvent(event) ? event.category : event.eventCategory;
   const eventDate = isEvent(event) ? event.date : event.eventDate;
   const eventLocation = isEvent(event) ? event.location : event.eventLocation;
-  const eventImage = isEvent(event) ? event.image : `https://placehold.co/600x400.png`;
+  const eventImage = isEvent(event) ? event.image : `https://picsum.photos/600/400`;
   const imageHint = isEvent(event) ? event['data-ai-hint'] : 'event concert';
 
   return (

@@ -9,12 +9,12 @@ import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
 const mockEvents: Event[] = [
-  { id: '1', name: 'Starlight Music Festival', category: 'Music', date: 'August 15-17, 2024', location: 'Emerald Valley Park', image: 'https://placehold.co/600x400.png', description: 'A weekend of amazing music under the stars.', "data-ai-hint": "music festival" },
-  { id: '2', name: 'City Marathon Championship', category: 'Sports', date: 'September 5, 2024', location: 'Downtown Metro Area', image: 'https://placehold.co/600x400.png', description: 'Cheer on the runners in the annual city marathon.', "data-ai-hint": "marathon running" },
-  { id: '3', name: 'Modern Art Showcase', category: 'Arts', date: 'September 20 - October 10, 2024', location: 'Metropolitan Art Gallery', image: 'https://placehold.co/600x400.png', description: 'Explore stunning works from contemporary artists.', "data-ai-hint": "art gallery" },
-  { id: '4', name: 'Annual Family Fun Fair', category: 'Family', date: 'August 24, 2024', location: 'Central City Fairgrounds', image: 'https://placehold.co/600x400.png', description: 'Games, rides, and fun for the whole family.', "data-ai-hint": "family fair" },
-  { id: '5', name: 'Indie Rock Night', category: 'Music', date: 'August 29, 2024', location: 'The Underground Venue', image: 'https://placehold.co/600x400.png', description: 'Discover your new favorite indie band.', "data-ai-hint": "rock concert" },
-  { id: '6', name: 'Premier League Showdown', category: 'Sports', date: 'September 12, 2024', location: 'National Stadium', image: 'https://placehold.co/600x400.png', description: 'A must-see match between top rivals.', "data-ai-hint": "soccer stadium" },
+  { id: '1', name: 'Starlight Music Festival', category: 'Music', date: 'August 15-17, 2024', location: 'Emerald Valley Park', image: 'https://picsum.photos/600/400', description: 'A weekend of amazing music under the stars.', "data-ai-hint": "music festival" },
+  { id: '2', name: 'City Marathon Championship', category: 'Sports', date: 'September 5, 2024', location: 'Downtown Metro Area', image: 'https://picsum.photos/600/400', description: 'Cheer on the runners in the annual city marathon.', "data-ai-hint": "marathon running" },
+  { id: '3', name: 'Modern Art Showcase', category: 'Arts', date: 'September 20 - October 10, 2024', location: 'Metropolitan Art Gallery', image: 'https://picsum.photos/600/400', description: 'Explore stunning works from contemporary artists.', "data-ai-hint": "art gallery" },
+  { id: '4', name: 'Annual Family Fun Fair', category: 'Family', date: 'August 24, 2024', location: 'Central City Fairgrounds', image: 'https://picsum.photos/600/400', description: 'Games, rides, and fun for the whole family.', "data-ai-hint": "family fair" },
+  { id: '5', name: 'Indie Rock Night', category: 'Music', date: 'August 29, 2024', location: 'The Underground Venue', image: 'https://picsum.photos/600/400', description: 'Discover your new favorite indie band.', "data-ai-hint": "rock concert" },
+  { id: '6', name: 'Premier League Showdown', category: 'Sports', date: 'September 12, 2024', location: 'National Stadium', image: 'https://picsum.photos/600/400', description: 'A must-see match between top rivals.', "data-ai-hint": "soccer stadium" },
 ];
 
 const categories = ['All', 'Music', 'Sports', 'Arts', 'Family'] as const;

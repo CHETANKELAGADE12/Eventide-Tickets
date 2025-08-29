@@ -12,19 +12,17 @@ const nextConfig: NextConfig = {
     remotePatterns: [
       {
         protocol: 'https',
-        hostname: 'placehold.co',
+        hostname: 'picsum.photos',
         port: '',
         pathname: '/**',
       },
     ],
   },
-  ...(process.env.NODE_ENV === 'development' && {
-    experimental: {
-      allowedDevOrigins: [
-        'https://*.cloudworkstations.dev',
-      ],
-    },
-  }),
+  experimental: {
+    ...(process.env.NODE_ENV === 'development' && {
+      allowedDevOrigins: ['https://*.cloudworkstations.dev'],
+    }),
+  },
 };
 
 export default nextConfig;
