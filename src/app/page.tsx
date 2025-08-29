@@ -32,7 +32,7 @@ export default function Home() {
       <Header />
       <main>
         <section className="py-12 md:py-20 text-center bg-card">
-          <div className="container mx-auto">
+          <div className="container mx-auto px-4">
             <h1 className="font-headline text-4xl md:text-6xl font-bold text-primary tracking-tight">Find Your Next Experience</h1>
             <p className="mt-4 max-w-3xl mx-auto text-lg text-muted-foreground">
               Discover and book tickets for the best events in town. From concerts to festivals, we've got you covered.
@@ -41,7 +41,7 @@ export default function Home() {
         </section>
 
         <section id="events" className="py-12 md:py-20">
-          <div className="container mx-auto">
+          <div className="container mx-auto px-4">
             <div className="flex flex-col items-center gap-6 mb-10">
               <h2 className="font-headline text-3xl md:text-4xl font-bold">Browse Events</h2>
               <div className="flex flex-wrap items-center justify-center gap-2">

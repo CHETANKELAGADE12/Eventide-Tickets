@@ -40,7 +40,7 @@ export function AIRecommendations() {
 
   return (
     <section id="ai-recommendations" className="py-12 md:py-20 bg-background">
-      <div className="container mx-auto">
+      <div className="container mx-auto px-4">
         <div className="text-center mb-10">
           <h2 className="font-headline text-3xl md:text-4xl font-bold text-primary">Can't Decide?</h2>
           <p className="text-muted-foreground mt-2 max-w-2xl mx-auto">
@@ -96,11 +96,11 @@ export function AIRecommendations() {
                     }}
                     className="w-full"
                   >
-                    <CarouselContent className="-ml-2">
+                    <CarouselContent className="-ml-4">
                       {state.recommendations.map((rec, index) => (
-                        <CarouselItem key={index} className="pl-2 md:basis-1/2">
-                          <div className="p-1">
-                            <EventCard event={rec} />
+                        <CarouselItem key={index} className="pl-4 basis-full md:basis-1/2">
+                          <div className="p-1 h-full">
+                            <EventCard event={rec} className="h-full"/>
                           </div>
                         </CarouselItem>
                       ))}
